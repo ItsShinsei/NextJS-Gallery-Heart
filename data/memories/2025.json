@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2025-02-14-valentines",
+    "date": "2025-02-14",
+    "type": "photo",
+    "title": "Valentine's, at that little cafe",
+    "media": ["photos/2025/valentines-1.jpg", "photos/2025/valentines-2.jpg"],
+    "caption": "You laughed so hard you almost knocked over the candle.",
+    "tags": ["dates", "favorites"],
+    "chapter": "Year Two"
+  },
+  {
+    "id": "2025-05-03-road-trip",
+    "date": "2025-05-03",
+    "type": "photo",
+    "title": "The road trip we almost didn't take",
+    "media": ["photos/2025/roadtrip-1.jpg"],
+    "caption": "Best decision we made all year.",
+    "tags": ["trips"],
+    "chapter": "Year Two"
+  },
+  {
+    "id": "2025-07-19-note",
+    "date": "2025-07-19",
+    "type": "note",
+    "title": "A note from that rainy Tuesday",
+    "media": [],
+    "caption": "I wrote this while you were asleep on the couch. Replace this with something real.",
+    "tags": ["letters"],
+    "chapter": "Year Two"
+  }
+]

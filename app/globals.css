@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  /* ---- Color tokens ---- */
+  --bg: #150f1b;              /* midnight plum — base canvas */
+  --bg-soft: #241a2e;         /* twilight violet — card/surface */
+  --bg-softer: #2f2239;       /* lighter surface for hover states */
+  --ink: #f5ece4;             /* warm ivory — primary text */
+  --ink-muted: #cabdc7;       /* softened ivory — secondary text */
+  --muted: #8d7f98;           /* lavender smoke — captions, timestamps */
+  --accent-rose: #e3a5a0;     /* dusty rose — primary accent */
+  --accent-gold: #d3b072;     /* muted gold — secondary accent, glow */
+  --line: rgba(245, 236, 228, 0.1);
+
+  /* ---- Type ---- */
+  --font-display: var(--font-fraunces);
+  --font-body: var(--font-manrope);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+/* Respect reduced-motion preferences site-wide */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Utility: soft glow used behind hero/signature elements */
+.glow {
+  filter: drop-shadow(0 0 40px rgba(211, 176, 114, 0.25));
+}
+
+/* Utility: hide scrollbar for horizontal chapter nav, keep it scrollable */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
