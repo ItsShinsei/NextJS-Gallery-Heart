@@ -19,7 +19,7 @@ export default function NotesPage() {
             notes
           </h1>
           <p className="mt-3 text-sm" style={{ color: "var(--muted)" }}>
-            tap an envelope.
+            Every words that mean so much to us.
           </p>
         </RevealWrapper>
       </section>

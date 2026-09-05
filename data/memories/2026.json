@@ -1,0 +1,34 @@
+[
+  {
+    "id": "2026-08-17-our-first-photobooth",
+    "date": "2026-08-17",
+    "type": "photo",
+    "title": "Our first photobooth",
+    "media": [
+      "photos/2026/Pic.jpg"
+    ],
+    "caption": "I was already overwhelmed at the time, you're still patient and smiles at me. i don't know how to pose but you still say i look good, i don think this is the best one but this is the on I will always cherish. I also realize how adorable we are together.",
+    "tags": [
+      "firsts",
+      "dates",
+      "favorites"
+    ],
+    "chapter": "2026"
+  },
+  {
+    "id": "2026-08-21-naughty-you",
+    "date": "2026-08-21",
+    "type": "photo",
+    "title": "Naughty you",
+    "media": [
+      "photos/2026/IMG-20260821-WA0070.jpg",
+      "photos/2026/IMG-20260821-WA0071.jpg",
+      "photos/2026/IMG-20260821-WA0072.jpg"
+    ],
+    "caption": "gosh i'm dazed when you sent me this, sometimes I can't help myself but imagine stuff when I see this image.",
+    "tags": [
+      "favorites"
+    ],
+    "chapter": "2026"
+  }
+]

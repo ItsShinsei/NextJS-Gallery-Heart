@@ -19,7 +19,7 @@ export default function TimelinePage() {
             every chapter, so far
           </h1>
           <p className="mt-3 text-sm" style={{ color: "var(--muted)" }}>
-            this keeps growing — check back whenever you want to remember something.
+            this keeps growing i will keep adding more and more :)
           </p>
         </RevealWrapper>
       </section>

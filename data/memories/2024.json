@@ -1,22 +1,20 @@
 [
   {
-    "id": "2024-09-01-first-photo",
-    "date": "2024-09-01",
+    "id": "2024-10-31-pipoooo",
+    "date": "2024-10-31",
     "type": "photo",
-    "title": "The very first photo of us",
-    "media": ["photos/2024/first-photo.jpg"],
-    "caption": "You hated this photo. I love it more every year.",
-    "tags": ["firsts", "favorites"],
-    "chapter": "Year One"
-  },
-  {
-    "id": "2024-12-24-christmas-eve",
-    "date": "2024-12-24",
-    "type": "photo",
-    "title": "Christmas Eve, your parents' place",
-    "media": ["photos/2024/christmas-1.jpg", "photos/2024/christmas-2.jpg"],
-    "caption": "First holiday together. I was so nervous.",
-    "tags": ["holidays"],
-    "chapter": "Year One"
+    "title": "PIPOOOO",
+    "media": [
+      "photos/2024/pipo.jpg",
+      "photos/2024/IMG-20260623-WA0116.jpg",
+      "photos/2024/IMG-20260623-WA0117.jpg"
+    ],
+    "caption": "Our first date? langsung ke Malang, kapan lagi yekan. also this is where i buy Pipo. btw, I lost most of the pictures but I don't want to asked you, i'm afraid i'll spoil this project too early",
+    "tags": [
+      "trips",
+      "dates",
+      "firsts"
+    ],
+    "chapter": "2024"
   }
 ]
