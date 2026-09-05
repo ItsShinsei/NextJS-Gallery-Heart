@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Fraunces, Manrope } from "next/font/google";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import MusicPlayer from "@/components/MusicPlayer";
 import "./globals.css";
 
@@ -27,6 +28,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-screen">
         {children}
         <MusicPlayer />
+        <SpeedInsights />
       </body>
     </html>
   );

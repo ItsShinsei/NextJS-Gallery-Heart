@@ -11,6 +11,7 @@
     "add-song": "node scripts/add-song.mjs"
   },
   "dependencies": {
+    "@vercel/speed-insights": "^2.0.0",
     "animejs": "^4.5.0",
     "howler": "^2.2.4",
     "next": "16.3.2",
